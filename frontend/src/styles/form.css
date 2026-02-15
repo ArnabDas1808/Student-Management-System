@@ -1,0 +1,33 @@
+.form-container {
+  max-width: 500px;
+  margin: 40px auto;
+  background: rgb(75, 144, 142);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  cursor: pointer;
+}
+
+button.secondary {
+  background-color: #2d56a8;
+}
+
+.preview-box {
+  text-align: left;
+}

@@ -1,0 +1,35 @@
+.sidebar {
+  width: 260px;
+  background-color: #1e293b;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-title {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.sidebar-btn {
+  background: none;
+  border: none;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  cursor: pointer;
+  margin-bottom: 8px;
+  border-radius: 5px;
+}
+
+.sidebar-btn:hover {
+  background-color: #334155;
+}
+
+.admin-info {
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid #475569;
+  font-size: 14px;
+}
